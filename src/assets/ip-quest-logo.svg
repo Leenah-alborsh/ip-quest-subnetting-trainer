@@ -1,0 +1,27 @@
+<svg width="320" height="320" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="blueGrad" x1="42" y1="36" x2="166" y2="194" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2C73FF"/>
+      <stop offset="1" stop-color="#163E9D"/>
+    </linearGradient>
+    <linearGradient id="pinkGrad" x1="154" y1="68" x2="280" y2="228" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF4FB2"/>
+      <stop offset="1" stop-color="#C72E8F"/>
+    </linearGradient>
+  </defs>
+  <path d="M160 30L175 72H145L160 30Z" fill="url(#blueGrad)"/>
+  <path d="M72 110L118 100L104 130L72 110Z" fill="url(#blueGrad)"/>
+  <path d="M248 110L216 130L202 100L248 110Z" fill="url(#blueGrad)"/>
+  <path d="M104 196L160 168L216 196L160 146L104 196Z" fill="url(#blueGrad)"/>
+  <path d="M160 54L194 100H249L205 133L219 196L160 164L101 196L115 133L71 100H126L160 54Z" stroke="#1D4AAE" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M118 82H146V205L110 226L118 82Z" fill="url(#blueGrad)"/>
+  <rect x="126" y="92" width="26" height="26" fill="url(#blueGrad)"/>
+  <path d="M160 92H214C247 92 270 113 270 144C270 176 247 198 214 198H196V176H209C227 176 239 164 239 147C239 130 227 118 209 118H160V92Z" fill="url(#pinkGrad)"/>
+  <path d="M196 176H228L184 209V138H214V186L196 176Z" fill="url(#pinkGrad)"/>
+  <path d="M52 278V226H73.6V278H52Z" fill="#1D4AAE"/>
+  <path d="M84 278V226H116C134.8 226 147 236.4 147 252C147 267.6 134.8 278 116 278H84ZM105.6 260.6H114.2C121.7 260.6 125.2 257.6 125.2 252C125.2 246.4 121.7 243.4 114.2 243.4H105.6V260.6Z" fill="#1D4AAE"/>
+  <path d="M161 278V226H200.8C220.2 226 232.6 236.1 232.6 251.9C232.6 267.7 220.2 278 200.8 278H161ZM182.6 260.8H199C206.2 260.8 210.8 257.4 210.8 251.9C210.8 246.5 206.2 243.2 199 243.2H182.6V260.8Z" fill="url(#pinkGrad)"/>
+  <path d="M239 278V226H292V242.8H260V245.5H289V261.1H260V264.2H293.5V278H239Z" fill="url(#pinkGrad)"/>
+  <path d="M189 292H286" stroke="#E545A4" stroke-width="10" stroke-linecap="round"/>
+  <path d="M286 292L270 281V303L286 292Z" fill="#E545A4"/>
+</svg>
