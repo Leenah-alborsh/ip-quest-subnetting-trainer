@@ -10,16 +10,22 @@ function Navbar({ activeSection, onNavigate, language, onToggleLanguage, t }) {
       animate={{ opacity: 1, y: 0 }}
       className="fixed inset-x-0 top-0 z-50 border-b border-slate-200/90 bg-white/90 backdrop-blur-xl"
     >
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-3 py-3 sm:px-6 sm:py-4 lg:px-8">
         <button
           type="button"
           onClick={() => onNavigate('learn')}
-          className="flex items-center gap-3 text-left"
+          className="flex min-w-0 items-center gap-2.5 text-left sm:gap-3"
         >
-          <img src={logo} alt="IP Quest logo" className="h-14 w-14 rounded-2xl object-contain shadow-lg shadow-blue-100" />
-          <div>
-            <p className="text-lg font-semibold text-slate-900">IP Quest</p>
-            <p className="text-xs uppercase tracking-[0.3em] text-slate-500">{t.appTagline}</p>
+          <img
+            src={logo}
+            alt="IP Quest logo"
+            className="h-12 w-12 shrink-0 rounded-2xl object-contain shadow-lg shadow-blue-100 sm:h-14 sm:w-14"
+          />
+          <div className="min-w-0">
+            <p className="text-base font-semibold text-slate-900 sm:text-lg">IP Quest</p>
+            <p className="hidden max-w-[8.5rem] text-[10px] uppercase tracking-[0.22em] text-slate-500 sm:block sm:max-w-none sm:text-xs sm:tracking-[0.3em]">
+              {t.appTagline}
+            </p>
           </div>
         </button>
 
@@ -44,19 +50,20 @@ function Navbar({ activeSection, onNavigate, language, onToggleLanguage, t }) {
           })}
         </nav>
 
-        <div className="flex items-center gap-3">
+        <div className="shrink-0">
           <button
             type="button"
             onClick={onToggleLanguage}
-            className="rounded-full border border-cyan-200 bg-cyan-50 px-4 py-2 text-sm text-cyan-700 transition hover:bg-cyan-100"
+            className="rounded-full border border-cyan-200 bg-cyan-50 px-3 py-2 text-xs leading-5 text-cyan-700 transition hover:bg-cyan-100 sm:px-4 sm:text-sm"
           >
-            {t.language}: {language === 'en' ? t.arabic : t.english}
+            <span className="hidden sm:inline">{t.language}: </span>
+            {language === 'en' ? t.arabic : t.english}
           </button>
         </div>
       </div>
 
-      <div className="px-4 pb-4 md:hidden">
-        <nav className="flex flex-wrap gap-2 rounded-3xl border border-slate-200 bg-slate-50 p-2">
+      <div className="px-3 pb-3 md:hidden">
+        <nav className="grid grid-cols-2 gap-2 rounded-3xl border border-slate-200 bg-slate-50 p-2">
           {links.map((link) => {
             const active = link.id === activeSection
 
@@ -65,7 +72,7 @@ function Navbar({ activeSection, onNavigate, language, onToggleLanguage, t }) {
                 key={link.id}
                 type="button"
                 onClick={() => onNavigate(link.id)}
-                className={`flex-1 rounded-2xl px-3 py-2 text-sm font-medium transition ${
+                className={`rounded-2xl px-3 py-2.5 text-sm font-medium transition ${
                   active
                     ? 'bg-gradient-to-r from-blue-500 to-violet-500 text-white'
                     : 'text-slate-600 hover:bg-white hover:text-slate-900'

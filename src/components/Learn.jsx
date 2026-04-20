@@ -108,39 +108,39 @@ function Learn({ t }) {
       <motion.div
         initial={{ opacity: 0, y: 16 }}
         animate={{ opacity: 1, y: 0 }}
-        className="rounded-[2rem] border border-slate-200 bg-white/95 p-8 shadow-xl shadow-blue-100/40"
+        className="rounded-[1.5rem] border border-slate-200 bg-white/95 p-4 shadow-xl shadow-blue-100/40 sm:rounded-[2rem] sm:p-8"
       >
-        <div className="grid gap-8 xl:grid-cols-[1.2fr_0.8fr]">
+        <div className="grid gap-5 sm:gap-8 xl:grid-cols-[1.2fr_0.8fr]">
           <div>
-            <p className="text-sm uppercase tracking-[0.35em] text-cyan-700">{t.learnLabel}</p>
-            <h1 className="mt-4 max-w-3xl text-4xl font-black leading-tight text-slate-900 sm:text-5xl">
+            <p className="text-xs uppercase tracking-[0.25em] text-cyan-700 sm:text-sm sm:tracking-[0.35em]">{t.learnLabel}</p>
+            <h1 className="mt-2 max-w-3xl text-[2.2rem] font-black leading-[1.08] text-slate-900 sm:mt-4 sm:text-5xl">
               {isArabic ? 'تعلّم subnetting خطوة بخطوة' : 'Learn subnetting one clear step at a time'}
             </h1>
-            <p className="mt-4 max-w-2xl text-base leading-8 text-slate-600">
+            <p className="mt-3 max-w-2xl text-[15px] leading-7 text-slate-600 sm:mt-4 sm:text-base sm:leading-8">
               {isArabic
                 ? 'رتبنا الشرح هنا بنفس تسلسل الفصل: الفئة، القناع الطبيعي، CIDR، الشبكات، المضيفين، ثم VLSM. الهدف أن يرى الطالب الطريق كاملًا بدون تشتت.'
                 : 'This lesson is arranged in the same order as the chapter: class, natural mask, CIDR, subnets, hosts, and then VLSM. The goal is to make the path easy to follow without visual overload.'}
             </p>
           </div>
 
-          <div className="rounded-3xl border border-slate-200 bg-slate-50 p-6">
-            <p className="text-sm font-semibold uppercase tracking-[0.25em] text-violet-700">
+          <div className="rounded-3xl border border-slate-200 bg-slate-50 p-4 sm:p-6">
+            <p className="text-xs font-semibold uppercase tracking-[0.24em] text-violet-700 sm:text-sm sm:tracking-[0.25em]">
               {isArabic ? 'تذكّر سريع' : 'Quick Memory'}
             </p>
-            <div className="mt-5 space-y-4">
+            <div className="mt-4 space-y-3 sm:mt-5 sm:space-y-4">
               <div className="rounded-2xl border border-slate-200 bg-white p-4">
                 <p className="text-sm text-slate-500">{isArabic ? 'Class A' : 'Class A'}</p>
-                <p className="mt-1 text-2xl font-bold text-slate-900">/8</p>
+                <p className="mt-1 text-xl font-bold text-slate-900 sm:text-2xl">/8</p>
                 <p className="mt-2 text-sm text-slate-600">{prefixToMask(8)}</p>
               </div>
               <div className="rounded-2xl border border-slate-200 bg-white p-4">
                 <p className="text-sm text-slate-500">{isArabic ? 'Class B' : 'Class B'}</p>
-                <p className="mt-1 text-2xl font-bold text-slate-900">/16</p>
+                <p className="mt-1 text-xl font-bold text-slate-900 sm:text-2xl">/16</p>
                 <p className="mt-2 text-sm text-slate-600">{prefixToMask(16)}</p>
               </div>
               <div className="rounded-2xl border border-slate-200 bg-white p-4">
                 <p className="text-sm text-slate-500">{isArabic ? 'Class C' : 'Class C'}</p>
-                <p className="mt-1 text-2xl font-bold text-slate-900">/24</p>
+                <p className="mt-1 text-xl font-bold text-slate-900 sm:text-2xl">/24</p>
                 <p className="mt-2 text-sm text-slate-600">{prefixToMask(24)}</p>
               </div>
             </div>

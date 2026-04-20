@@ -26,7 +26,7 @@ function App() {
         t={t}
       />
 
-      <main className="mx-auto max-w-7xl px-4 pb-12 pt-32 sm:px-6 sm:pt-36 lg:px-8">
+      <main className="mx-auto max-w-7xl px-3 pb-10 pt-28 sm:px-6 sm:pb-12 sm:pt-36 lg:px-8">
         <motion.section
           key={activeSection}
           initial={{ opacity: 0, y: 18 }}
@@ -34,7 +34,7 @@ function App() {
           transition={{ duration: 0.35 }}
           className="space-y-8"
         >
-          <div className="rounded-[2rem] border border-slate-200 bg-white/75 p-4 shadow-xl shadow-blue-100/40 backdrop-blur-sm sm:p-6">
+          <div className="rounded-[1.5rem] border border-slate-200 bg-white/75 p-3 shadow-xl shadow-blue-100/40 backdrop-blur-sm sm:rounded-[2rem] sm:p-6">
             {activeSection === 'learn' && <Learn t={t} />}
             {activeSection === 'practice' && <Practice t={t} />}
           </div>
@@ -43,7 +43,7 @@ function App() {
       </main>
 
       <footer className="mt-6 border-t border-slate-200 bg-white/80 backdrop-blur-sm">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 text-sm text-slate-500 sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-7xl flex-col gap-1 px-4 py-4 text-center text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between sm:text-left sm:px-6 lg:px-8">
           <span>IP Quest</span>
           <span className="font-medium text-slate-600">Made by Leenah Alborsh</span>
         </div>

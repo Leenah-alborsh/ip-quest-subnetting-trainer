@@ -27,16 +27,16 @@ function FieldExplanation({ item, t }) {
 
 function SegmentCard({ segment, values, onChange, t, feedback }) {
   return (
-    <div className="rounded-[1.75rem] border border-[#d9ece8] bg-white p-5 shadow-sm shadow-[#d9ece8]/30">
-      <div className="mb-5 flex flex-wrap items-start justify-between gap-3">
+    <div className="rounded-[1.4rem] border border-[#d9ece8] bg-white p-4 shadow-sm shadow-[#d9ece8]/30 sm:rounded-[1.75rem] sm:p-5">
+      <div className="mb-4 flex flex-col gap-2 sm:mb-5 sm:flex-row sm:flex-wrap sm:items-start sm:justify-between sm:gap-3">
         <div>
-          <h4 className="text-xl font-semibold text-[#1f5f59]">
+          <h4 className="text-lg font-semibold text-[#1f5f59] sm:text-xl">
             {t.languageCode === 'ar'
               ? `القسم ${segment.name} (${segment.hosts} جهاز)`
               : `Segment ${segment.name} (${segment.hosts} devices)`}
           </h4>
         </div>
-        <span className="text-sm font-medium text-[#7c918e]">{segment.positionHint}</span>
+        <span className="text-xs font-medium text-[#7c918e] sm:text-sm">{segment.positionHint}</span>
       </div>
 
       <div className="grid gap-4 lg:grid-cols-2">
@@ -50,7 +50,7 @@ function SegmentCard({ segment, values, onChange, t, feedback }) {
               value={values.networkId}
               onChange={(event) => onChange(segment.id, 'networkId', event.target.value)}
               placeholder="192.168.10.0"
-              className="w-full rounded-2xl border border-[#d9ece8] bg-[#fbfffd] px-4 py-3 text-base text-slate-900 outline-none transition focus:border-[#62b6a8] focus:ring-2 focus:ring-[#62b6a8]/20"
+            className="w-full rounded-2xl border border-[#d9ece8] bg-[#fbfffd] px-3.5 py-3 text-sm text-slate-900 outline-none transition focus:border-[#62b6a8] focus:ring-2 focus:ring-[#62b6a8]/20 sm:px-4 sm:text-base"
             />
             <p className="mt-2 text-xs text-[#8da19e]">
               {t.languageCode === 'ar' ? 'الصيغة المتوقعة: x.x.x.x' : 'Expected format: x.x.x.x'}
@@ -69,7 +69,7 @@ function SegmentCard({ segment, values, onChange, t, feedback }) {
               value={values.unused}
               onChange={(event) => onChange(segment.id, 'unused', event.target.value)}
               placeholder="0"
-              className="w-full rounded-2xl border border-[#d9ece8] bg-[#fbfffd] px-4 py-3 text-base text-slate-900 outline-none transition focus:border-[#62b6a8] focus:ring-2 focus:ring-[#62b6a8]/20"
+            className="w-full rounded-2xl border border-[#d9ece8] bg-[#fbfffd] px-3.5 py-3 text-sm text-slate-900 outline-none transition focus:border-[#62b6a8] focus:ring-2 focus:ring-[#62b6a8]/20 sm:px-4 sm:text-base"
             />
             <p className="mt-2 text-xs text-[#8da19e]">
               {t.languageCode === 'ar' ? 'الصيغة المتوقعة: رقم صحيح' : 'Expected format: integer'}
@@ -165,18 +165,20 @@ function QuestionBox({
   }
 
   return (
-    <div className="rounded-[2rem] border border-[#d9ece8] bg-[#f9fffd] p-4 shadow-xl shadow-[#d9ece8]/40 sm:p-6">
-      <div className="rounded-[1.8rem] border border-[#e4efec] bg-white p-6 shadow-sm">
+    <div className="rounded-[1.5rem] border border-[#d9ece8] bg-[#f9fffd] p-3 shadow-xl shadow-[#d9ece8]/40 sm:rounded-[2rem] sm:p-6">
+      <div className="rounded-[1.3rem] border border-[#e4efec] bg-white p-4 shadow-sm sm:rounded-[1.8rem] sm:p-6">
         <div className="text-center">
-          <h2 className="text-3xl font-bold tracking-tight text-[#1f5f59]">{question.title}</h2>
+          <h2 className="text-[2rem] font-bold leading-tight tracking-tight text-[#1f5f59] sm:text-3xl">
+            {question.title}
+          </h2>
         </div>
 
-        <div className="mt-6 rounded-[1.5rem] border border-[#dcefeb] bg-[#f4fbf8] p-5">
-          <p className="text-sm leading-7 text-[#385f59]">{question.prompt}</p>
+        <div className="mt-5 rounded-[1.25rem] border border-[#dcefeb] bg-[#f4fbf8] p-4 sm:mt-6 sm:rounded-[1.5rem] sm:p-5">
+          <p className="text-sm leading-7 text-[#385f59] sm:text-base">{question.prompt}</p>
         </div>
 
-        <div className="mt-4 rounded-[1.5rem] border border-[#efdca8] bg-[#fff8e8] p-5">
-          <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#9a7b2e]">
+        <div className="mt-4 rounded-[1.25rem] border border-[#efdca8] bg-[#fff8e8] p-4 sm:rounded-[1.5rem] sm:p-5">
+          <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#9a7b2e] sm:text-sm">
             {t.languageCode === 'ar' ? 'التعليمات' : 'Instructions'}
           </p>
           <ul className="mt-3 space-y-2 text-sm leading-7 text-[#6f5c28]">
@@ -199,12 +201,12 @@ function QuestionBox({
           ))}
         </div>
 
-        <div className="mt-5 rounded-[1.75rem] border border-[#d9ece8] bg-white p-5 shadow-sm shadow-[#d9ece8]/30">
-          <div className="mb-4 flex flex-wrap items-start justify-between gap-3">
-            <h4 className="text-xl font-semibold text-[#1f5f59]">
+        <div className="mt-5 rounded-[1.4rem] border border-[#d9ece8] bg-white p-4 shadow-sm shadow-[#d9ece8]/30 sm:rounded-[1.75rem] sm:p-5">
+          <div className="mb-4 flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-start sm:justify-between sm:gap-3">
+            <h4 className="text-lg font-semibold text-[#1f5f59] sm:text-xl">
               {t.languageCode === 'ar' ? 'المجموع النهائي' : 'Totals'}
             </h4>
-            <span className="text-sm font-medium text-[#7c918e]">
+            <span className="text-xs font-medium leading-5 text-[#7c918e] sm:text-sm">
               {t.languageCode === 'ar'
                 ? 'يشمل أي جزء غير مخصص بعد آخر قسم'
                 : 'Includes any unallocated space after the last segment'}
@@ -220,7 +222,7 @@ function QuestionBox({
               value={answers.total}
               onChange={(event) => onAnswerChange('total', 'value', event.target.value)}
               placeholder="0"
-              className="w-full rounded-2xl border border-[#d9ece8] bg-[#fbfffd] px-4 py-3 text-base text-slate-900 outline-none transition focus:border-[#62b6a8] focus:ring-2 focus:ring-[#62b6a8]/20"
+              className="w-full rounded-2xl border border-[#d9ece8] bg-[#fbfffd] px-3.5 py-3 text-sm text-slate-900 outline-none transition focus:border-[#62b6a8] focus:ring-2 focus:ring-[#62b6a8]/20 sm:px-4 sm:text-base"
             />
             <p className="mt-2 text-xs text-[#8da19e]">
               {t.languageCode === 'ar' ? 'الصيغة المتوقعة: رقم صحيح' : 'Expected format: integer'}
@@ -230,7 +232,7 @@ function QuestionBox({
           <FieldExplanation item={feedback?.total} t={t} />
         </div>
 
-        <div className="mt-6 flex flex-wrap gap-3">
+        <div className="mt-6 grid gap-3 sm:flex sm:flex-wrap">
           <button
             type="button"
             onClick={onSubmit}

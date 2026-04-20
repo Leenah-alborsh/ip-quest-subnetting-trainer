@@ -408,6 +408,48 @@ function generateScenarioQuestion(t = {}) {
         { department: 'Support', hosts: 5 },
       ],
     },
+    {
+      title:
+        t.languageCode === 'ar'
+          ? 'VLSM - توزيع الطوابق'
+          : 'VLSM - Floor Allocation',
+      baseNetwork: '192.168.50.0',
+      basePrefix: 24,
+      introIp: '192.168.50.33',
+      segments: [
+        { name: 'A', hosts: 90 },
+        { name: 'B', hosts: 20 },
+        { name: 'C', hosts: 6 },
+      ],
+    },
+    {
+      title:
+        t.languageCode === 'ar'
+          ? 'VLSM - توزيع الفروع'
+          : 'VLSM - Branch Allocation',
+      baseNetwork: '172.20.14.0',
+      basePrefix: 24,
+      introIp: '172.20.14.101',
+      segments: [
+        { name: 'A', hosts: 50 },
+        { name: 'B', hosts: 25 },
+        { name: 'C', hosts: 8 },
+      ],
+    },
+    {
+      title:
+        t.languageCode === 'ar'
+          ? 'VLSM - توزيع الوحدات'
+          : 'VLSM - Unit Allocation',
+      baseNetwork: '10.20.30.0',
+      basePrefix: 24,
+      introIp: '10.20.30.88',
+      segments: [
+        { name: 'A', hosts: 70 },
+        { name: 'B', hosts: 18 },
+        { name: 'C', hosts: 10 },
+      ],
+    },
   ]
   const scenario = randomItem(scenarios)
   const allocations = vlsmAllocate(scenario.base, scenario.departments)
